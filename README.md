@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**kurianvarkey/kurianvarkey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+With over 24 years of experience in the IT industry, I am a dedicated professional specialising in developing large-scale, high-performance web applications. My career journey has taken me from a VB6 programmer to a seasoned web developer and Tech Lead, with extensive experience in SaaS, CRM, ERP, CMS, and e-commerce platforms.
 
-Here are some ideas to get you started:
+I have a demonstrated ability to deliver successful products on schedule, including a SaaS product that scaled to support 12,000 users. A key part of this success was my work on architecting and optimising fast and scalable REST APIs using technologies like Golang and Octane. I am a fast learner, an adaptable and collaborative team player, and was honored to be named Employee of the Year in 2022.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Tech Stack Includes:
+
+* **Server-Side Programming:** Golang, PHP
+
+* **Frameworks:** Laravel, Gin (Golang), CodeIgniter
+
+* **Client-Side UI/Programming:** TypeScript JavaScript, jQuery, Svelte
+
+* **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB
+
+* **Tools & Platforms:** Git, Docker, AWS, Redis, RabbitMQ
+
+### Connect with Me:
+
+Feel free to reach out if you'd like to collaborate on a project or just chat about software development!
+
+[LinkedIn Profile](https://www.linkedin.com/in/kurian-paulose-6343763/)
+
+⭐️ From Kurian
