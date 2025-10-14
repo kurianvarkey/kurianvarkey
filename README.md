@@ -10,7 +10,7 @@ I have a demonstrated ability to deliver successful products on schedule, includ
 
 * **Frameworks:** Laravel, Gin (Golang), CodeIgniter
 
-* **Client-Side UI/Programming:** TypeScript JavaScript, jQuery, Svelte
+* **Client-Side UI/Programming:** JavaScript, jQuery, TypeScript, Svelte
 
 * **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB
 
