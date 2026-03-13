@@ -1,6 +1,6 @@
 # Hi there 👋
 
-With over 24 years of experience in the IT industry, I am a dedicated professional specialising in developing large-scale, high-performance web applications. My career journey has taken me from a VB6 programmer to a seasoned web developer and Tech Lead, with extensive experience in SaaS, CRM, ERP, CMS, and e-commerce platforms.
+With over 25 years of experience in the IT industry, I am a dedicated professional specialising in developing large-scale, high-performance web applications. My career journey has taken me from a VB6 programmer to a seasoned web developer and Tech Lead, with extensive experience in SaaS, CRM, ERP, CMS, and e-commerce platforms.
 
 I have a demonstrated ability to deliver successful products on schedule, including a SaaS product that scaled to support 12,000 users. A key part of this success was my work on architecting and optimising fast and scalable REST APIs using technologies like Golang and Octane. I am a fast learner, an adaptable and collaborative team player, and was honored to be named Employee of the Year in 2022.
 
